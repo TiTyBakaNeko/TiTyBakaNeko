@@ -1,0 +1,6 @@
+_preview/
+*.png
+*.jpg
+*.webp
+.DS_Store
+Thumbs.db

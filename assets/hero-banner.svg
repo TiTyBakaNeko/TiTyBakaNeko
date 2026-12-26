@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="TiTyBakaNeko — Ninomiya Yuno, Embedded Control, Indie Game, Systems Tooling">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0F17"/>
+      <stop offset="55%" stop-color="#0E1420"/>
+      <stop offset="100%" stop-color="#131A26"/>
+    </linearGradient>
+
+    <radialGradient id="glow-gold" cx="0.79" cy="0.46" r="0.38">
+      <stop offset="0%" stop-color="#D7A83E" stop-opacity="0.16"/>
+      <stop offset="48%" stop-color="#D7A83E" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#D7A83E" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-slate" cx="0.18" cy="0.12" r="0.45">
+      <stop offset="0%" stop-color="#64748B" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#64748B" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="rule-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D7A83E" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#D7A83E" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#94A3B8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#94A3B8" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="orbit-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D7A83E" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#D7A83E" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#94A3B8" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <linearGradient id="orbit-cool" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CBD5E1" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#64748B" stop-opacity="0.04"/>
+    </linearGradient>
+
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-width="0.6" stroke-opacity="0.055"/>
+    </pattern>
+
+    <clipPath id="frame-clip">
+      <rect x="0.5" y="0.5" width="1199" height="279" rx="12" ry="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-clip)">
+    <!-- Base surfaces -->
+    <rect width="1200" height="280" fill="url(#bg-dark)"/>
+    <rect width="1200" height="280" fill="url(#grid-dark)"/>
+    <rect width="1200" height="280" fill="url(#glow-slate)"/>
+    <rect width="1200" height="280" fill="url(#glow-gold)"/>
+
+    <!-- Subtle top and bottom guide rules -->
+    <line x1="64" y1="36" x2="1136" y2="36" stroke="#94A3B8" stroke-width="0.6" stroke-opacity="0.16"/>
+    <line x1="64" y1="212" x2="720" y2="212" stroke="url(#rule-fade)" stroke-width="0.75"/>
+
+    <!-- Fine ruler ticks along top rule -->
+    <g stroke="#94A3B8" stroke-opacity="0.24" stroke-width="0.75">
+      <line x1="200" y1="36" x2="200" y2="41"/>
+      <line x1="360" y1="36" x2="360" y2="41"/>
+      <line x1="520" y1="36" x2="520" y2="41"/>
+      <line x1="680" y1="36" x2="680" y2="41"/>
+      <line x1="840" y1="36" x2="840" y2="41"/>
+      <line x1="1000" y1="36" x2="1000" y2="41"/>
+    </g>
+
+    <!-- Corner calibration brackets -->
+    <g fill="none" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.38">
+      <path d="M 24 40 L 24 24 L 40 24"/>
+      <path d="M 1160 24 L 1176 24 L 1176 40"/>
+      <path d="M 24 240 L 24 256 L 40 256"/>
+      <path d="M 1160 256 L 1176 256 L 1176 240"/>
+    </g>
+
+    <!-- Orbital / phase-plane geometric motif (right side) -->
+    <g transform="translate(968, 130)">
+      <!-- Coordinate crosshairs -->
+      <line x1="-156" y1="0" x2="156" y2="0" stroke="#94A3B8" stroke-width="0.6" stroke-opacity="0.16" stroke-dasharray="3 5"/>
+      <line x1="0" y1="-102" x2="0" y2="102" stroke="#94A3B8" stroke-width="0.6" stroke-opacity="0.16" stroke-dasharray="3 5"/>
+
+      <!-- Outer reference ring -->
+      <circle cx="0" cy="0" r="96" fill="none" stroke="url(#orbit-cool)" stroke-width="0.9"/>
+      <circle cx="0" cy="0" r="68" fill="none" stroke="#94A3B8" stroke-width="0.6" stroke-opacity="0.18" stroke-dasharray="2 4"/>
+
+      <!-- Inclined elliptical orbits -->
+      <ellipse cx="0" cy="0" rx="134" ry="44" transform="rotate(-18)" fill="none" stroke="url(#orbit-gold)" stroke-width="1.25"/>
+      <ellipse cx="0" cy="0" rx="108" ry="30" transform="rotate(24)" fill="none" stroke="url(#orbit-cool)" stroke-width="0.9"/>
+
+      <!-- Subtle dashed phase curve -->
+      <path d="M -142 36 C -92 -48, -32 -54, 0 0 S 94 52, 144 -34" fill="none" stroke="#D7A83E" stroke-width="0.8" stroke-opacity="0.32" stroke-dasharray="4 4"/>
+
+      <!-- Degree tick marks around outer circle -->
+      <g stroke="#94A3B8" stroke-opacity="0.3" stroke-width="0.8">
+        <line x1="0" y1="-96" x2="0" y2="-103"/>
+        <line x1="96" y1="0" x2="103" y2="0"/>
+        <line x1="0" y1="96" x2="0" y2="103"/>
+        <line x1="-96" y1="0" x2="-103" y2="0"/>
+      </g>
+
+      <!-- Focal body -->
+      <circle cx="0" cy="0" r="14" fill="#D7A83E" fill-opacity="0.08">
+        <animate attributeName="r" values="13;17;13" dur="7s" repeatCount="indefinite"/>
+        <animate attributeName="fill-opacity" values="0.06;0.14;0.06" dur="7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="4.5" fill="#D7A83E"/>
+      <circle cx="0" cy="0" r="1.8" fill="#FFF7DF"/>
+
+      <!-- Companion orbital nodes -->
+      <g transform="rotate(-18)">
+        <circle cx="104" cy="-28" r="7" fill="#D7A83E" fill-opacity="0.12">
+          <animate attributeName="fill-opacity" values="0.08;0.22;0.08" dur="5.5s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="104" cy="-28" r="2.6" fill="#E8C76A"/>
+        <circle cx="-118" cy="21" r="2" fill="#CBD5E1" fill-opacity="0.82"/>
+      </g>
+
+      <!-- Subtle numeric telemetry caption -->
+      <text x="164" y="-54" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="9.5" letter-spacing="1.2">PHASE / 01</text>
+      <text x="-158" y="88" text-anchor="start" fill="#64748B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="9.5" letter-spacing="1.1">CAN · 1 MBPS</text>
+    </g>
+
+    <!-- Top eyebrow metadata -->
+    <text x="64" y="29" fill="#D7A83E" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" letter-spacing="2.4" opacity="0.9">INDEPENDENT ENGINEERING</text>
+    <text x="1136" y="29" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" letter-spacing="1.8">PROFILE · REV 2026</text>
+
+    <!-- Main wordmark -->
+    <text x="64" y="128" fill="#F1F5F9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="48" font-weight="600" letter-spacing="-0.8">TiTyBakaNeko</text>
+
+    <!-- Short accent bar -->
+    <rect x="64" y="146" width="46" height="2" rx="1" fill="#D7A83E"/>
+
+    <!-- Subtitle -->
+    <text x="64" y="178" fill="#94A3B8" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13.5" letter-spacing="0.2">Ninomiya Yuno  ·  Embedded Control / Indie Game / Systems Tooling</text>
+
+    <!-- Bottom technical domain strip -->
+    <text x="64" y="242" fill="#64748B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" letter-spacing="1.1">STM32 · CAN · FreeRTOS    /    Godot 4 · GLSL · FSRS    /    Python · Linux</text>
+
+    <!-- Right-bottom Japanese epigraph -->
+    <text x="1136" y="242" text-anchor="end" fill="#94A3B8" fill-opacity="0.72" font-family="'Hiragino Kaku Gothic ProN','Yu Gothic UI','Meiryo','Noto Sans CJK JP',sans-serif" font-size="11.5" letter-spacing="0.8">惑星が落ちる頃、あなたと私引かれあって。</text>
+  </g>
+
+  <!-- Crisp outer hairline border -->
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="12" ry="12" fill="none" stroke="#94A3B8" stroke-opacity="0.22" stroke-width="1"/>
+</svg>
