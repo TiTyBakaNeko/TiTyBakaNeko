@@ -17,7 +17,7 @@ Clean layered architecture, reproducible builds, and measurable verification ove
 | Project | Summary | Core Stack |
 | :--- | :--- | :--- |
 | [**stm32&#8209;can&#8209;control&#8209;template**](https://github.com/TiTyBakaNeko/stm32-can-control-template)<br><sub>Starter Template · `Open Source` · `CI Passing`</sub> | Layered **STM32F4/F1 HAL** template separating BSP, actuator drivers (`M3508 / C620` CAN, UART serial servo), cascaded PID algorithms, IDLE-DMA `SBUS` decoding, CubeMX `.ioc` profiles, and strict C99 host unit tests. | `C99` · `STM32 HAL`<br>`CAN` · `PID` |
-| [**SenTower**](https://github.com/TiTyBakaNeko/SenTower)<br><sub>Android / Desktop Game · `v1.1.5` · `Open Source`</sub> | Offline-first **watercolor paper-cut roguelike RPG** for Japanese mastery (Kana to JLPT N1) — **7,972** vocab entries, **511** grammar patterns, **2,689** offline dual-voice clips, FSRS spaced repetition, and dual-source hot updates. | `Godot 4.8` · `GDScript`<br>`FSRS` · `Android` |
+| [**SenTower**](https://github.com/TiTyBakaNeko/SenTower)<br><sub>Android / Desktop Game · `v1.2.0` · `Open Source`</sub> | Offline-first **watercolor paper-cut roguelike RPG** for Japanese mastery (Kana to JLPT N1) — **7,972** vocab entries, **511** grammar patterns, **2,689** offline dual-voice clips, FSRS spaced repetition, and dual-source hot updates. | `Godot 4.8` · `GDScript`<br>`FSRS` · `Android` |
 
 ## Engineering Stack
 
